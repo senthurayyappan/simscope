@@ -38,7 +38,7 @@ simscope = "simscope.cli:main"
 [project.optional-dependencies]
 viewer = [
     "starlette==1.10.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.58.0",
     "watchfiles>=1.1",
 ]
 mujoco = ["mujoco>=3.14"]
